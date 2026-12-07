@@ -2,7 +2,7 @@
 
 [Repository Guide](README.md) | [English](Course-Information.md) | [한국어](Course-Information.ko.md)
 
-> **Last Updated:** 2026-11-24
+> **Last Updated:** 2026-12-08
 
 ## Table of Contents
 
@@ -107,18 +107,6 @@
 | W14 | 12/1, 12/3 | Machine learning approaches for disease prediction (classification category) | HW3 |
 | W15 | 12/8, 12/10 | Role of software scientists in interdisciplinary work, course review | - |
 | W16 | 12/15, 12/17 | Final exam | Final exam |
-
-- The planned topics follow the weekly study contents of the syllabus. The syllabus states that the plan for the second half of the semester could be modified depending on the students' learning achievement.
-- The lecture decks map to the lecture notes as follows. The chapter numbers of the lecture notes follow the order of the decks, so from Chapter 4 on they differ from the deck numbers.
-  - `Chap1.WarmUp_R_Programming`: [Ch01](Lecture-Notes/Ch01_R-Programming-Basics/Concepts_Lecture.md)
-  - `Chap2-1.Introduction_CI`, `Chap2-2.DataStructure_CI`: [Ch02](Lecture-Notes/Ch02_Introduction-to-Convergence-Informatics/Concepts_Lecture.md)
-  - `Chap3.Unsupervised_Learning`: [Ch03](Lecture-Notes/Ch03_Unsupervised-Learning/Concepts_Lecture.md)
-  - `Chap3-1_add.Dimension_Reduction_PCA`, `Chap3-2_add.Dimension_Reduction_PCA_handon`, `Chap3-3_add.Dimension_Reduction`: [Ch04](Lecture-Notes/Ch04_Dimension-Reduction-and-PCA/Concepts_Lecture.md)
-  - `Chap4.Modeling`: [Ch05](Lecture-Notes/Ch05_Modeling/Concepts_Lecture.md)
-  - `Chap5.Supervised_Learning`: [Ch06](Lecture-Notes/Ch06_Supervised-Learning/Concepts_Lecture.md)
-- The lecture demonstration R code was covered in the classes on unsupervised learning (11/5, 11/10, 11/12), linear regression (11/19), and supervised learning (12/3), and the lab code organized from it is in the [`Coursework` index](Coursework/README.md).
-- HW1 asked for calculations and written explanations of Minkowski distance matrices, hierarchical clustering, Silhouette scores, Rand indices, and related topics without R code, and HW2 and HW3 were assignments analyzing real data with R. The assignment handouts, explanations, and solution code of HW2 and HW3 are in the [`Coursework` index](Coursework/README.md).
-- `Ch07`-`Ch12` are supplementary units on the topics of weeks 9-14 of the syllabus, which were not taught in class; starting from week 9, they correspond to those weeks in order, one unit per week ([Ch07](Lecture-Notes/Ch07_Introduction-to-Bioinformatics/Concepts_Lecture.md), [Ch08](Lecture-Notes/Ch08_Sequence-Analysis-Algorithms/Concepts_Lecture.md), [Ch09](Lecture-Notes/Ch09_Statistics-for-High-Throughput-Data/Concepts_Lecture.md), [Ch10](Lecture-Notes/Ch10_Biomarker-Discovery-and-Feature-Selection/Concepts_Lecture.md), [Ch11](Lecture-Notes/Ch11_Gene-Expression-Profiling-with-Clustering-and-Networks/Concepts_Lecture.md), [Ch12](Lecture-Notes/Ch12_Machine-Learning-for-Disease-Prediction/Concepts_Lecture.md)). The topics of week 15 (the role of software scientists in interdisciplinary research, and the course review) are not academic content, so they have no unit.
 
 ---
 
