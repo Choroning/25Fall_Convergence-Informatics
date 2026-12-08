@@ -6,7 +6,7 @@
 
 ## Table of Contents
 
-- [1. Instructor, Teaching Assistant, and Research Lab](#1-instructor-teaching-assistant-and-research-lab)
+- [1. Instructor and Research Lab](#1-instructor-and-research-lab)
 - [2. Schedule and Class Format](#2-schedule-and-class-format)
 - [3. Assessment](#3-assessment)
 - [4. Course Policies](#4-course-policies)
@@ -17,12 +17,10 @@
 
 <br>
 
-## 1. Instructor, Teaching Assistant, and Research Lab
+## 1. Instructor and Research Lab
 
-- **Instructor:** Prof. Minseok Seo, Department of Computer Science and Software Engineering
-- **Office:** Room 7-326A
-- **Office Hours:** Monday 13:00 ~ 14:50, Tuesday 15:00 ~ 17:00, Wednesday 13:00 ~ 17:00
-- **Teaching Assistant:** Runs the R code submitted for the assignments and the final exam.
+- **Instructor:** Prof. Minseok Seo
+- **Office Hours:** Monday 13:00 ~ 14:50, Tuesday 15:00 ~ 17:00, and Wednesday 13:00 ~ 17:00, in the instructor's office, Room 7-326A.
 
 ---
 
@@ -30,23 +28,16 @@
 
 ## 2. Schedule and Class Format
 
-- **Credits (Hours):** 3 (3)
-- **Intended For:** Third- and fourth-year students (major elective)
-- **Language of Instruction:** English
+- **Course Description:** An interdisciplinary, computer-oriented introduction to informatics in various academic and industrial fields such as biology, medicine, pharmacology, agricultural science, smart farms, and social science. Students learn the concepts and practical use of data science based on statistics and computer science, with a particular focus on biology and medicine, where information technology is most actively applied.
+- **Course Type:** Major elective
+- **Department:** Department of Computer Science and Software Engineering
+- **Intended For:** Third- and fourth-year students
+- **Prerequisites:** There is no required prerequisite, but one or more programming languages (C, C++, Java, Python, R, SAS, etc.), Probability and Statistics, Data Mining, Linear Algebra, Introduction to Big Data, Data Structures, and Molecular Biology and Medical Science are helpful.
+- **Credits:** 3 credits (3 hours per week)
 - **Class Times:** Monday period 7 (15:00 ~ 15:50), Wednesday periods 8-9 (16:00 ~ 17:50)
-- **Classroom:** Room 7-315 (Mon, Wed)
-- **Class Format:** Lectures, discussions, practice, and Q&A. Lectures are based on slides that consider cutting-edge software technology in various disciplines, discussion sessions develop the ability to work with various fields and people, and assignments apply the information technology learned in the lectures to actual data. Q&A helps students fully understand a variety of informatics skills.
-- **Lectures:** Lectures use the slides uploaded on Blackboard and give opportunities to think about the academic issues raised during the lecture through Q&A. Students are recommended to review the relevant areas in advance according to the weekly topic.
-- **Practical Analysis:** Students apply the theory they have learned to real data as assignments at home. R and Python are the most common languages for informatics, and this class uses R. The instructor provides example code for practice, so no prior knowledge of R is required, and no prior knowledge of biology or medicine is required either.
-- **Attendance:** Attendance is checked.
-- **Exam Supervision:** Exams are not held unsupervised.
-- **Study Objectives:** Students who complete the course are expected to learn the following.
-  1. Concepts and applications of information technology (data science)
-  2. Practical application of information technology in various fields
-  3. Computational technologies used for informatics
-  4. Statistical skills employed in informatics
-  5. Fundamentals of R programming for data analysis and visualization
-  6. Detailed concepts of bioinformatics and computational biology
+- **Classroom:** Room 7-315
+- **Class Format:** Lectures are given in English and consist of lectures, discussions, practice, and Q&A. Lectures use the slides uploaded on Blackboard, and students apply the theory they have learned to real data in R analysis assignments done at home. The instructor provides example code for practice, so no prior knowledge of R, biology, or medicine is required.
+- **Course Website:** Blackboard (distribution of lecture slides)
 
 ---
 
@@ -56,17 +47,17 @@
 
 | Item | Weight |
 |:-----|-----:|
-| Quizzes | 0% |
 | Midterm Exam | 30% |
 | Final Exam | 30% |
 | Assignments | 30% |
 | Attendance | 10% |
 
-- The midterm and final exams account for 60% of the total score.
-- There are 2-4 hands-on assignments on data analysis using R programming, worth 30% in total.
-- Students should actively participate in discussions to maximize learning outcomes.
-- Evaluation results are fed back to the students.
-- The final exam was held on Wednesday of week 16 (12/17) as a practical exam analyzing real data with R. The exam paper (.docx), the R code used for the answers (.R), and the answer sheets (.xlsx) were compressed and submitted on the LMS as `Final_YourID_YourName.zip`.
+- **Grading:** Evaluation results are fed back to the students.
+- **Assignments:** There are 2-4 R data analysis assignments that apply the theory to real data, and a student who can solve an assignment in another language may use a language they are comfortable with (e.g., Python with NumPy, SciPy, SymPy, StatsModels, and Pandas). Solutions to the assignments are in the [`Coursework` index](Coursework/README.md).
+- **Midterm Exam:** Held in week 8.
+- **Midterm Exam Scope:** from the `Chap1.WarmUp_R_Programming` deck through the `Chap3-3_add.Dimension_Reduction` deck, that is, Chapters 1-4.
+- **Final Exam:** Held on Wednesday of week 16 (12/17) as a practical exam analyzing real data with R.
+- **Final Exam Scope:** from the `Chap4.Modeling` deck through the `Chap5.Supervised_Learning` deck, that is, Chapters 5-6.
 
 ---
 
@@ -74,14 +65,9 @@
 
 ## 4. Course Policies
 
-- Assignments apply the theory to real data using R, a free tool. A student who can solve an assignment in another language may use a language they are comfortable with (e.g., Python with NumPy, SciPy, SymPy, StatsModels, and Pandas).
-- Assignment answers are written in Korean or English. The deliverables are the report (.docx) and the entire R code written (.R), and the R code must run cleanly when the teaching assistant runs it.
-- Students may consult with friends, but copying R code is strictly prohibited, and the analysis methods must not be the same.
-- The final exam data were real research data that only the instructor was authorized to use for education, so uploading them directly to commercial LLMs such as ChatGPT or Gemini was prohibited, and the data other than the exam paper had to be deleted immediately after the exam. Apart from direct data uploads, students were encouraged to actively use AI tools.
-- In all processes of taking the course (attending lectures, writing and submitting assignments, exams, etc.), students must participate in learning with honesty and passion according to the purpose and educational philosophy of the university, devote themselves to creative learning based on moral sensitivity, faithfully carry out what they have promised the faculty and fellow students, and respect the character of the faculty and other students and observe basic manners.
-- Credits obtained through dishonest means such as plagiarism, reuse of assignments from other classes, or cheating on exams are revoked even after they have been granted, and disciplinary action such as suspension, withdrawal, or expulsion may follow depending on the circumstances.
-- The university operates a plagiarism inspection system (Blackboard) to raise awareness of learning ethics and to encourage creativity, and students must check in advance whether their submissions constitute plagiarism.
-- Students with questions about support services for students with disabilities can consult Prof. Minseok Seo to find the best way to take the course for their type of disability.
+- **Attendance:** Attendance is checked.
+- **Use of Generative AI:** In the final exam, uploading the exam data directly to commercial LLMs such as ChatGPT or Gemini was prohibited, and students were otherwise encouraged to actively use AI tools.
+- **Plagiarism and Cheating:** Students may consult with friends, but copying R code is strictly prohibited, and the analysis methods must not be the same.
 
 ---
 
@@ -122,5 +108,3 @@
 | Reference | H. Wickham and G. Grolemund, *R for Data Science*. Sebastopol, CA, USA: O'Reilly Media, 2017. [Online]. Available: https://r4ds.had.co.nz/ |
 | Reference | S. Holmes and W. Huber, *Modern Statistics for Modern Biology*. Cambridge, U.K.: Cambridge University Press, 2019. [Online]. Available: https://www.huber.embl.de/msmb/index.html |
 | Other | R documentation and CRAN packages |
-
-- All three reference books are freely available online.
